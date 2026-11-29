@@ -79,3 +79,10 @@ Jackrong started this guide from the questions that come with a first fine-tune.
 ```
 
 [Apache-2.0 license](./LICENSE) · The MTP toolkit and linked models and datasets carry their own terms.
+
+
+## 🤝 贡献
+欢迎提交 Issue 反馈问题、提交 PR 共同完善项目。提问题前请检索是否已有重复工单。
+## 📄 许可证
+本项目采用 MIT 协议开源，详见 [LICENSE](LICENSE) 文件。
+项目对你有帮助，欢迎 Star ⭐ 支持！
