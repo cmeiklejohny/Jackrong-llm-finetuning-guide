@@ -86,3 +86,26 @@ Jackrong started this guide from the questions that come with a first fine-tune.
 ## 📄 许可证
 本项目采用 MIT 协议开源，详见 [LICENSE](LICENSE) 文件。
 项目对你有帮助，欢迎 Star ⭐ 支持！
+
+
+## Build Pipeline
+
+Jackrong-llm-finetuning-guide uses GitHub Actions for CI/CD.
+
+### Pipeline Stages
+```
+commit → lint → test → build → push → deploy → smoke-test
+```
+
+| Stage | Runs On | Duration |
+|-------|---------|----------|
+| Lint | Every PR | 15s |
+| Test | Every PR | 3m |
+| Build | main + tags | 2m |
+| Deploy | main | 4m |
+| Smoke | main | 1m |
+
+### Artifacts
+- Docker image pushed to GHCR
+- Coverage report uploaded to Codecov
+- Binary attached to GitHub Release on tags
